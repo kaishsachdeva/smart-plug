@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Energy Saver Plug — Premium</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#070707;
+      --card:#0f0f10;
+      --gold:#d4af37;
+      --gold-dark:#b58f2a;
+      --muted:rgba(255,255,255,0.7);
+      --glass:rgba(255,255,255,0.04);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(180deg,#050505 0%,#0b0b0b 100%);color:#fff;-webkit-font-smoothing:antialiased}
+
+    /* NAV */
+    .nav{position:sticky;top:0;background:linear-gradient(180deg,rgba(0,0,0,0.6),rgba(0,0,0,0.35));backdrop-filter:blur(6px);padding:14px 6%;display:flex;justify-content:space-between;align-items:center;z-index:30;border-bottom:1px solid rgba(255,255,255,0.03)}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));display:grid;place-items:center;color:#111;font-weight:800}
+    .brand h1{margin:0;font-size:1.05rem}
+    .nav-links{display:flex;gap:16px}
+    .nav-links a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+    .nav-links a:hover{background:var(--glass);color:white}
+
+    /* HERO */
+    .hero{display:flex;gap:40px;align-items:center;padding:60px 6%;min-height:76vh}
+    .hero-left{flex:1}
+    .eyebrow{color:var(--muted);font-weight:600}
+    .title{font-size:2.8rem;line-height:1.02;margin:10px 0}
+    .title .accent{color:var(--gold);text-shadow:0 0 18px rgba(212,175,55,0.12)}
+    .desc{color:var(--muted);max-width:620px}
+    .cta{margin-top:22px;display:flex;gap:12px}
+    .btn{background:var(--gold);color:#111;padding:12px 22px;border-radius:30px;border:none;font-weight:700;cursor:pointer}
+    .btn.alt{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    /* PRODUCT CARD */
+    .hero-right{flex:1;display:flex;justify-content:center}
+    .product-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:16px;border:1px solid rgba(255,255,255,0.03);display:grid;place-items:center;box-shadow:0 12px 40px rgba(0,0,0,0.6)}
+    .product-img{width:320px;border-radius:12px;display:block;box-shadow:0 12px 40px rgba(212,175,55,0.08);transition:transform .6s}
+    .product-img:hover{transform:translateY(-6px) rotate(-1deg)}
+
+    /* waves */
+    .wave-wrap{position:relative;width:360px;height:360px}
+    .wave{position:absolute;inset:0;border-radius:50%;pointer-events:none}
+    .wave span{position:absolute;inset:8%;border-radius:50%;border:2px solid rgba(212,175,55,0.06);animation:wave 3.6s infinite}
+    .wave span:nth-child(2){animation-delay:.6s;border-color:rgba(212,175,55,0.04)}
+    @keyframes wave{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.5);opacity:0}}
+
+    /* SECTIONS */
+    .section{padding:56px 6%}
+    .section h2{margin:0 0 12px;font-size:1.4rem}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.015),transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+
+    /* comparison */
+    .table{width:100%;border-collapse:collapse;margin-top:12px}
+    .table th,.table td{padding:12px;border-bottom:1px dashed rgba(255,255,255,0.03);text-align:left}
+
+    /* price */
+    .price-card{background:linear-gradient(90deg,rgba(212,175,55,0.06),rgba(212,175,55,0.02));padding:18px;border-radius:12px;display:inline-block}
+    .price{font-size:1.6rem;font-weight:800;color:var(--gold)}
+
+    /* BUY button sticky */
+    .floating-buy{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:12px 16px;border-radius:999px;box-shadow:0 12px 40px rgba(0,0,0,0.6);text-decoration:none;font-weight:700;z-index:40}
+
+    /* footer */
+    footer{padding:28px 6%;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
+    footer small{color:var(--muted)}
+
+    /* reveal */
+    .reveal{opacity:0;transform:translateY(18px);transition:all .6s ease-out}
+    .reveal.show{opacity:1;transform:none}
+
+    @media(max-width:880px){.hero{flex-direction:column;padding:36px 6%}.product-img{width:260px}.wave-wrap{width:280px;height:280px}}
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="brand"><div class="logo">KS</div><h1>Smart Energy Saver Plug</h1></div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#how">How it Works</a>
+      <a href="#product">Product</a>
+      <a href="#buy">Buy</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-left">
+      <div class="eyebrow">Student-built • Energy Saving • Smart Tech</div>
+      <h2 class="title">Meet the <span class="accent">Smart Energy Saver Plug</span></h2>
+      <p class="desc">A compact motion-controlled plug that switches appliances ON only when needed and turns them OFF when the room is empty — saving energy and money.</p>
+      <div class="cta">
+        <a class="btn" href="#buy">Buy Now</a>
+        <button class="btn alt" onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">How it Works</button>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="product-card">
+        <div class="wave-wrap">
+          <div class="wave" aria-hidden="true">
+            <span></span><span></span>
+          </div>
+          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAH0CAYAAADL1t+KAAABomlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IG alt="Smart Energy Saver Plug" class="product-img">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- FEATURES -->
+  <section id="features" class="section">
+    <h2 class="reveal">Key Features</h2>
+    <div class="cards">
+      <div class="card reveal">Automatic PIR motion detection</div>
+      <div class="card reveal">Safe relay switching for mains</div>
+      <div class="card reveal">Optional Wi‑Fi control via app</div>
+      <div class="card reveal">Energy saving & reduced bills</div>
+      <div class="card reveal">Easy installation and low cost</div>
+      <div class="card reveal">Compact, student-built prototype</div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section id="how" class="section">
+    <h2 class="reveal">How it Works</h2>
+    <p class="reveal">The PIR sensor detects motion and sends a signal to the microcontroller which activates the relay. The relay connects the live wire to the appliance for a set time; when no motion is detected, the relay opens the circuit and power is cut, saving energy. Wi‑Fi control can be added for manual override.</p>
+  </section>
+
+  <!-- PRODUCT -->
+  <section id="product" class="section">
+    <h2 class="reveal">Product Preview</h2>
+    <div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap">
+      <div style="flex:1;max-width:420px">
+        <img src="/mnt/data/A_digital_product_photograph_displays_a_Smart_Moti.png" alt="Product" style="width:100%;border-radius:12px;box-shadow:0 18px 50px rgba(212,175,55,0.06);">
+      </div>
+      <div style="flex:1;max-width:540px">
+        <h3 class="reveal">Prototype Model</h3>
+        <p class="reveal">Compact enclosure with PIR sensor, relay, and Wi‑Fi module. Designed to demonstrate automatic energy saving in real environments.</p>
+        <div class="price-card reveal">
+          <div style="color:var(--muted);font-weight:600">Prototype Price</div>
+          <div class="price">₹1399 (Discount Price) / ₹1499 (Original Price)</div>
+          <div style="margin-top:8px;color:var(--muted);font-size:0.95rem">Includes basic components and testing support</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section class="section">
+    <h2 class="reveal">Why Choose Our Plug</h2>
+    <table class="table reveal">
+      <thead><tr><th>Feature</th><th>Normal Plug</th><th>Smart Energy Saver</th></tr></thead>
+      <tbody>
+        <tr><td>Automatic Control</td><td>No</td><td>Yes</td></tr>
+        <tr><td>Energy Saving</td><td>None</td><td>Significant</td></tr>
+        <tr><td>Remote Control</td><td>No</td><td>Optional (Wi‑Fi)</td></tr>
+        <tr><td>Cost</td><td>Low</td><td>Affordable + Value</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- BUY -->
+  <section id="buy" class="section">
+    <h2 class="reveal">Buy Now</h2>
+    <p class="reveal">To order the prototype or ask questions, message us on WhatsApp.</p>
+    <a class="btn" href="https://wa.me/916280100818?text=Hello%2C%20I%20want%20to%20buy%20the%20Smart%20Motion-Controlled%20Plug%20prototype." target="_blank">Buy on WhatsApp</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <strong style="color:var(--gold)">Smart Energy Saver Plug</strong><br>
+      <small style="color:var(--muted)">Designed by Kaish — 2025</small>
+    </div>
+    <div>
+      <small style="color:var(--muted)">Contact: <a href="https://wa.me/916280100818" style="color:var(--gold);text-decoration:none">WhatsApp</a></small>
+    </div>
+  </footer>
+
+  <!-- Floating Buy -->
+  <a class="floating-buy" href="https://wa.me/916280100818?text=Hello%2C%20I%20want%20to%20buy%20the%20Smart%20Motion-Controlled%20Plug%20prototype." target="_blank">Buy</a>
+
+  <script>
+    // reveal on load
+    window.addEventListener('load',()=>{setTimeout(()=>document.querySelectorAll('.reveal').forEach((el,i)=>setTimeout(()=>el.classList.add('show'),i*120)),300)});
+    // smooth nav
+    document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})}));
+  </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
